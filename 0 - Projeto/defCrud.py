@@ -1,13 +1,10 @@
-
 def mostrar(tabela):
     print(tabela)
-
 
 def salvar(tabela):
     tabela.to_csv("dados/produtos.csv", index=False)
     tabela.to_excel("dados/produtos.xlsx", index=False)
     print("-- Salvo com Sucesso --")
-
 
 def inserir(tabela):
     produto = input("Digite o nome do produto: ")
@@ -18,13 +15,11 @@ def inserir(tabela):
     tabela.loc[len(tabela)] = [produto, categoria, quantidade, valor]
     print("-- Inserido com Sucesso --")
 
-
 def deletar(tabela):
     indice = int(input("Digite o indice do item que deseja deletar: "))
     tabela = tabela.drop(indice).reset_index(drop=True)
     print("-- Deletado com Sucesso --")
     return tabela
-
 
 def consultar(tabela):
     campo = input("Digite aqui o campo para realizar a pesquisa: ")
@@ -36,7 +31,6 @@ def consultar(tabela):
 
         item = tabela[tabela[campo] == valor]
         print(item)
-
 
 def alterarIndice(tabela):
     indice = int(input("Digite o indice do produto: "))
@@ -54,7 +48,6 @@ def alterarIndice(tabela):
     else:
         print("!! Campo não encontrado !!")
 
-
 def alterarPesquisa(tabela):
     campo = input("Digite qual o campo deseja alterar do produto: ")
     valor = input("Digite o valor do campo que deseja alterar: ")
@@ -71,7 +64,6 @@ def alterarPesquisa(tabela):
         tabela.loc[tabela[campo] == valor, campo] = valorNovo
     else:
         print("!! Campo não Encontrado !!")
-
 
 def deletarPesquisa(tabela):
     campo = input("Digite aqui o campo para realizar a pesquisa: ")

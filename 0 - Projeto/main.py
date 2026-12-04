@@ -16,16 +16,16 @@ while True:
 
     match escolha:
         case "1":
-            subprocess.run(["python", "crud.py"])
+            subprocess.run(["python", "0 - Projeto\\crud.py"])
 
         case "2":
-            subprocess.run(["python", "relatorios.py"])
+            subprocess.run(["python", "0 - Projeto\\relatorios.py"])
 
         case "3":
             senha = input("Digite a senha de administrador: ")
 
             if senha == "1234":
-                subprocess.run(["python", "dados.py"])
+                subprocess.run(["python", "0 - Projeto\\dados.py"])
             else:
                 print("!! Senha incorreta !!")
 

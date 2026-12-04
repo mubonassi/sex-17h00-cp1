@@ -1,7 +1,5 @@
-
 import pandas as pd
 import matplotlib.pyplot as plt
-
 
 def grafPizza(tabela, agrupado=False):
     cores = ["purple","pink","red","orange","yellow"]
@@ -32,7 +30,6 @@ def grafPizza(tabela, agrupado=False):
 
     plt.show()
 
-
 def grafLinhas(tabela, agrupado=False):
     if agrupado:
         x = tabela.index
@@ -55,7 +52,6 @@ def grafLinhas(tabela, agrupado=False):
     plt.tight_layout()
 
     plt.show()
-
 
 def grafBarra(tabela, agrupado=False):
     if agrupado:
@@ -87,7 +83,6 @@ def grafBarra(tabela, agrupado=False):
 
     plt.show()
 
-
 def filtrar(tabela):
     try:
         filtro = input("> Digite se a pesquisa será de valor maior '>' ou menor '<': ")
@@ -106,7 +101,6 @@ def filtrar(tabela):
     except:
         print("ERRO: Algo cabuloso. Não sei. Mas impedi de dar zika.")
         return False
-
 
 def agrupar(tabela):
     escolha = input("> Digite se deseja por 'soma' (de quantidade) ou por 'média' (preço): ")
